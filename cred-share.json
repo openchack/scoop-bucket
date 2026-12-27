@@ -1,0 +1,22 @@
+{
+    "version": "2.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/openchack/cred-share/releases/download/v2.1.1/cred-share_2.1.1_windows_amd64.zip",
+            "bin": [
+                "cred-share.exe"
+            ],
+            "hash": "1e098cb644485ba45ad43b0a7dae09271cc6c73bb33a627b36a6399bc4e8a5b3"
+        },
+        "arm64": {
+            "url": "https://github.com/openchack/cred-share/releases/download/v2.1.1/cred-share_2.1.1_windows_arm64.zip",
+            "bin": [
+                "cred-share.exe"
+            ],
+            "hash": "00532100df347bab08fc9217accfc28ccc4602ca4cf86f223db8fb76c1d8fd98"
+        }
+    },
+    "homepage": "https://openchack.com/projects/cred-share/",
+    "license": "Apache-2.0",
+    "description": "Share a secret over chat or email, encrypted to the receiver"
+}
