@@ -1,19 +1,19 @@
 {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openchack/cred-share/releases/download/v2.3.0/cred-share_2.3.0_windows_amd64.zip",
+            "url": "https://github.com/openchack/cred-share/releases/download/v2.4.0/cred-share_2.4.0_windows_amd64.zip",
             "bin": [
                 "cred-share.exe"
             ],
-            "hash": "7b57c963d5989e38bf2a70291ec7a25046c14e77da26c0ed3d6d0d575509cac7"
+            "hash": "8e1c7dd6209f45922c9ff02bb62f0321c63c458e30d1d8ece60468c1037ae793"
         },
         "arm64": {
-            "url": "https://github.com/openchack/cred-share/releases/download/v2.3.0/cred-share_2.3.0_windows_arm64.zip",
+            "url": "https://github.com/openchack/cred-share/releases/download/v2.4.0/cred-share_2.4.0_windows_arm64.zip",
             "bin": [
                 "cred-share.exe"
             ],
-            "hash": "37d5f686eca6848356401f27162aa6ada67114bd7bb8caf86b2649d24dd990d4"
+            "hash": "905c75e9ceaa9d896cee0ccb1f7e00735184993b5499906eb8dec52a7f84f157"
         }
     },
     "homepage": "https://openchack.com/projects/cred-share/",
